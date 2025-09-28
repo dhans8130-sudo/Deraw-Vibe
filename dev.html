@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>My Blog - Home</title>
+  <style>
+    /* Global Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #f5f5f5;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    /* Header & Navbar */
+    header {
+      background: #1c5d9d;
+      color: white;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 1.8rem;
+      letter-spacing: 1px;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+    }
+
+    nav a, nav button {
+      color: white;
+      margin-left: 1rem;
+      padding: 0.5rem 1rem;
+      font-weight: bold;
+      background: none;
+      border: none;
+      cursor: pointer;
+      position: relative;
+      transition: background 0.2s;
+    }
+
+    nav a:hover, nav button:hover {
+      background: rgba(255,255,255,0.1);
+      border-radius: 4px;
+    }
+
+    /* Dropdown Styles */
+    .dropdown {
+      position: relative;
+    }
+
+    .dropdown-content {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+      background: #34495e;
+      min-width: 200px;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+    }
+
+    .dropdown-content a {
+      display: block;
+      padding: 0.75rem 1rem;
+      color: white;
+    }
+
+    .dropdown-content a:hover {
+      background: #3b5998;
+    }
+
+    .dropdown:hover .dropdown-content {
+      display: block;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url('https://picsum.photos/1200/400') center/cover no-repeat;
+      color: white;
+      text-align: center;
+      padding: 6rem 1rem;
+      position: relative;
+      text-transform: uppercase;
+    }
+    .hero p{
+        text-transform: capitalize;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.4);
+      z-index: 0;
+    }
+
+    .hero h2, .hero p {
+      position: relative;
+      z-index: 1;
+      margin: 0;
+    }
+
+    .hero h2 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+      letter-spacing: 1px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+    }
+
+    /* Main Content */
+    .content {
+      max-width: 1200px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .post {
+      background: white;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .post:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+
+    .post img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .post-content {
+      padding: 1rem;
+    }
+
+    .post-content h3 {
+      margin-top: 0;
+      font-size: 1.3rem;
+    }
+
+    .post-content p {
+      color: #666;
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      padding: 1rem;
+      background: #2c3e50;
+      color: white;
+      margin-top: 20rem;
+    }
+
+    /* Responsive */
+    @media screen and (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      nav a, nav button {
+        margin: 0.2rem 0;
+      }
+
+      .dropdown-content {
+        position: relative;
+      }
+      
+    }
+    #insight{
+        text-align:justify;
+        font-size: large;
+        margin-top: 50px;
+        margin-bottom: 50px;
+         margin-left: 110px;
+         margin-right: 110px;
+         font-family:'Times New Roman', Times, serif;
+      }
+      .class-name:after {
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(226, 226, 226);
+    border-top: 2px solid rgb(226, 226, 226);
+    content: "";
+    display: block;
+    height: 1px;
+    margin-top: 100px;
+    margin-left: 110px;
+    margin-right: 110px;
+}
+#id{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+     color: #ffffff;
+    text-shadow: #2c3e50;
+    text-transform: uppercase;
+   font-size: larger;
+   font-weight: bolder;
+   background-color: #1c5d9d;
+   
+    
+}
+  </style>
+</head>
+<body>
+    <div id="id">
+        <h1>THE DERAVIBES</h1>
+    </div>
+   
+<header>
+  
+  <br><br>
+  <nav>
+    <a href="#">Home</a>
+    <div class="dropdown">
+      <button>EHS ▼</button>
+      <div class="dropdown-content">
+        <a href="#">Environment</a>
+        <a href="#">Health</a>
+        <a href="#">Safety</a>
+        <a href="#">Guides & How-Tos</a>
+        <a href="#">News & Insights</a>
+        <a href="#">Opinion & Analysis</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <button>Science ▼</button>
+      <div class="dropdown-content">
+        <a href="#">Physics & Chemistry</a>
+        <a href="#">Biology & Life Sciences</a>
+        <a href="#">Environmental Science</a>
+        <a href="#">Space & Astronomy</a>
+        <a href="#">Experiments & Research</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <button>Technology & AI ▼</button>
+      <div class="dropdown-content">
+        <a href="#">Artificial Intelligence</a>
+        <a href="#">Robotics & Automation</a>
+        <a href="#">Gadgets & Innovations</a>
+        <a href="#">Software & Tools</a>
+        <a href="#">AI in EHS</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <button>Geopolitics ▼</button>
+      <div class="dropdown-content">
+        <a href="#">Global Affairs</a>
+        <a href="#">Conflicts & Resolutions</a>
+        <a href="#">Energy & Resources</a>
+        <a href="#">Policy & Strategy</a>
+        <a href="#">Insights</a>
+      </div>
+    </div>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Welcome to my Blog</h2>
+  <p>Where environment,innovation and geopolitics meet thoughtful exploration</font></p>
+</section>
+
+<section  id="insight">
+  <p>A comprehensive knowledge hub dedicated to exploring Environment, Health & Safety (EHS), Science, Technology, Artificial Intelligence, and Geopolitics. Our platform is designed for curious minds, professionals, and students seeking in-depth insights, practical guidance, and thought-provoking analysis across multiple disciplines that shape our modern world.
+
+In the EHS section, we provide detailed coverage of environmental sustainability, workplace safety, public health trends, and cutting-edge practices in safety and risk management. From understanding climate change and biodiversity conservation to exploring occupational safety protocols and health innovations, our content equips readers with both knowledge and actionable solutions.
+
+Our Science section delves into the latest discoveries and research across physics, chemistry, biology, environmental science, and space exploration, presenting complex concepts in a clear, engaging, and accessible manner. Readers can explore experimental findings, breakthrough studies, and hands-on guides to deepen their understanding of the natural world.
+
+The Technology & AI section showcases innovations transforming industries, societies, and everyday life. From artificial intelligence, machine learning, and robotics to automation, software tools, and AI applications in EHS, we provide readers with insights into the practical and ethical implications of emerging technologies.
+
+In Geopolitics, we analyze global events, policy developments, conflicts, energy dynamics, and strategic trends shaping international relations. Our articles combine critical analysis, research-backed perspectives, and informed commentary to help readers understand complex geopolitical landscapes.
+
+At My Blog, we prioritize accuracy, clarity, and engagement, ensuring every article delivers actionable knowledge, informed perspectives, and intellectual stimulation. Whether you are a student, researcher, professional, or lifelong learner, our platform encourages critical thinking, informed decision-making, and a deeper understanding of the forces shaping our world.
+
+Join our community of inquisitive readers to stay well-informed, inspired, and prepared to navigate the challenges and opportunities of a rapidly evolving global landscape.</p>
+</section>
+<main class="content">
+  <article class="post">
+    <img src="https://picsum.photos/1200/400" alt="Post image">
+    <div class="post-content">
+      <h3>Blog Post Title One</h3>
+      <p>A short excerpt of the first blog post to entice readers to click and read more.</p>
+    </div>
+  </article>
+
+  <article class="post">
+    <img src="https://picsum.photos/400/200?random=2" alt="Post image">
+    <div class="post-content">
+      <h3>Blog Post Title Two</h3>
+      <p>A short excerpt of the second blog post to give readers an idea of what it's about.</p>
+    </div>
+  </article>
+
+  <article class="post">
+    <img src="https://picsum.photos/400/200?random=3" alt="Post image">
+    <div class="post-content">
+      <h3>Blog Post Title Three</h3>
+      <p>A quick snippet from the third post to draw readers in for more details.</p>
+    </div>
+  </article>
+
+  
+
+</main>
+<div class="class-name"></div>
+<footer>
+  &copy
+  contact US
+</footer>
+
+</body>
+</html>
